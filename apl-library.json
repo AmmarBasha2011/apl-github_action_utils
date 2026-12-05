@@ -1,0 +1,20 @@
+{
+  "name": "github_action_utils",
+  "package": "github-action-utils",
+  "version": "1.0.0",
+  "title": "مكتبة github_action_utils — مكتبة github_action_utils للغة APL للغة APL",
+  "description": "مكتبة github_action_utils للغة APL. كلمات عربية للغة APL تلف حزمة github_action_utils.",
+  "entry": "github_action_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "github-action-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "github_action_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-github_action_utils"
+}
